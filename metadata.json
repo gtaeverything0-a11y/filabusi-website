@@ -1,0 +1,6 @@
+{
+  "name": "Filabusi Government Primary School",
+  "description": "Official redesigned website for Filabusi Government Primary School in Filabusi, Insiza District, Matabeleland South, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
